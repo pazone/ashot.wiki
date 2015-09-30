@@ -1,3 +1,3 @@
 #Welcome to the AShot wiki!
 
-[[my internal link|internal-ref]]
+[[my internal link|Shooting strategies]]
