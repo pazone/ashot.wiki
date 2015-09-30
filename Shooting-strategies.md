@@ -54,6 +54,8 @@ new AShot()
 ```
 
 In iOS 8 Safari introduces a feature when browser's header might be 65px or 41px (with address bar hidden).
+![iOS Safari with browser header](https://raw.githubusercontent.com/frolovs/ashot/DPR_to_VerticalPastingShootingStrategy/doc/img/YandexTouchOniPhone.png)
+
 
 For example to capture pages on iPad 2 we will use a strategy that can detect current height of browser's header.
 
