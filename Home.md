@@ -41,7 +41,7 @@ new AShot()
 When using AShot to capture screen of a device (iOS, Android) or it's simulator, then resulting image is returned with browser's header.
 
 For example to capture page on iOS 7 device we will use fixed header's height of 98px.
-
+![iOS Safari with browser header](https://raw.githubusercontent.com/frolovs/ashot/DPR_to_VerticalPastingShootingStrategy/doc/img/iPadSafariWithHeader.png)
 ```java
 int header = 98;
 int footer = 0;
