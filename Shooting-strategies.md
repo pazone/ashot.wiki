@@ -75,3 +75,6 @@ new AShot()
   .shootingStrategy(iPadShootingStrategy)
   .takeScreenshot(webDriver);
 ```
+
+It will result in following image
+![iOS Safari with browser header](https://raw.githubusercontent.com/frolovs/ashot/DPR_to_VerticalPastingShootingStrategy/doc/img/YandexTouchOniPhone_compiled.png)
