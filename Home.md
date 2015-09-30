@@ -1,3 +1,3 @@
 #Welcome to the AShot wiki!
 
-[[my internal link|Shooting strategies]]
+Examples to capture screen shots with various [[Shooting strategies|Shooting strategies]]
