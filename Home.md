@@ -1,4 +1,4 @@
-Welcome to the AShot wiki!
+#Welcome to the AShot wiki!
 
 #####Capturing shots from browsers with pixel ratio > 1 (Retina displays)
 Easy to capture shots from HD screens when device pixel ratio is greater that one.
