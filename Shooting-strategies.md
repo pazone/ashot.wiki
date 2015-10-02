@@ -37,7 +37,7 @@ new AShot()
 
 #####Capturing shots when a browser has fixed or variable header height
 When using AShot to capture screen of a device (iOS, Android) or it's simulator, then resulting image is returned with browser's header.
-![iOS Safari with browser header](https://raw.githubusercontent.com/frolovs/ashot/DPR_to_VerticalPastingShootingStrategy/doc/img/iPadSafariWithHeader.png)
+![iOS Safari with browser header](https://raw.githubusercontent.com/yandex-qatools/ashot/master/doc/img/iPadSafariWithHeader.png)
 
 For example to capture page on iOS 7 device we will use fixed header's height of 98px.
 ```java
@@ -54,7 +54,7 @@ new AShot()
 ```
 
 In iOS 8 Safari introduces a feature when browser's header might be 65px or 41px (with address bar hidden).
-![iOS Safari with browser header](https://raw.githubusercontent.com/frolovs/ashot/DPR_to_VerticalPastingShootingStrategy/doc/img/YandexTouchOniPhone_uber_compiled.png)
+![iOS Safari with browser header](https://raw.githubusercontent.com/yandex-qatools/ashot/master/doc/img/YandexTouchOniPhone_uber_compiled.png)
 
 
 For example to capture pages on iPad 2 we will use a strategy that can detect current height of browser's header.
