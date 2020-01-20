@@ -1,4 +1,4 @@
-#####Capturing shots from browsers with pixel ratio > 1 (Retina displays)
+##### Capturing shots from browsers with pixel ratio > 1 (Retina displays)
 Easy to capture shots from HD screens when device pixel ratio is greater that one.
 ```java
 new AShot()
@@ -6,7 +6,7 @@ new AShot()
   .takeScreenshot(webDriver);
 ```
 
-#####Taking screenshots from a device like iPad with non Retina display
+##### Taking screenshots from a device like iPad with non Retina display
 ```java
 int scrollTimeout = 500;
 int header = 98;
@@ -20,7 +20,7 @@ new AShot()
   .takeScreenshot(webDriver);
 ```
 
-#####Taking screenshots from a device like iPad with Retina display
+##### Taking screenshots from a device like iPad with Retina display
 ```java
 int scrollTimeout = 500;
 int header = 98;
@@ -35,7 +35,7 @@ new AShot()
   .takeScreenshot(webDriver);
 ```
 
-#####Capturing shots when a browser has fixed or variable header height
+##### Capturing shots when a browser has fixed or variable header height
 When using AShot to capture screen of a device (iOS, Android) or it's simulator, then resulting image is returned with browser's header.
 ![iOS Safari with browser header](https://raw.githubusercontent.com/yandex-qatools/ashot/master/doc/img/iPadSafariWithHeader.png)
 
